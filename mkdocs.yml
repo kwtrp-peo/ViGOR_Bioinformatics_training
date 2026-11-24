@@ -107,32 +107,13 @@ copyright: >
   © 2026 ViGOR. All rights reserved.
 
 nav:
-
   - Home: index.md
 
-  - Course Information:
-      - Overview: course/overview.md
-      - Course Schedule: course/schedule.md
-      - Data : course/data.md
-      - Software Installation: course/software.md
-
-  - Day 1:
-      - Introduction: day1/index.md
-
-  - Day 2:
-      - Introduction: day2/index.md
-      - Practical: day2/practical.md
-
-  - Day 3:
-      - Introduction: day3/index.md
-      - Practical: day3/practical.md
-
-  - Day 4:
-      - Introduction: day4/index.md
-      - Practical: day4/practical.md
-
-  - Day 5:
-      - Introduction: day5/index.md
-      - Practical: day5/practical.md
+  - Training Modules:
+      - Introduction: modules/introduction.md
+      - Metagenomics Analysis: modules/metagenomics.md
+      - NGS Analysis: modules/ngs-analysis.md
+      - Phylogenetics: modules/phylogenetics.md
+      - Pipelines and Workflows: modules/pipelines-workflows.md
 
 

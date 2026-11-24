@@ -1,30 +1,45 @@
-# ViGOR Bioinformatics Course
-
+# Bioinformatics Short Course
 ---
 ## Welcome
 
-Welcome to the **ViGOR Bioinformatics Short Course**, a five-day intensive programme designed to equip researchers, laboratory scientists, epidemiologists, and public health professionals with practical bioinformatics skills for infectious disease surveillance and outbreak response.
+Welcome to the ViGOR Bioinformatics Training Portal.
 
-The course combines interactive lectures with hands-on practical sessions, guiding participants from the fundamentals of bioinformatics to genome assembly, metagenomics, phylogenetics, and workflow development for pathogen genomics.
+This platform provides learning resources, practical exercises and reference materials to support capacity building in bioinformatics and genomic surveillance.
 
----
-## Learning Outcomes
+The training is organised into five modules, covering foundational bioinformatics concepts, metagenomic analysis, next-generation sequencing, phylogenetics, and reproducible bioinformatics workflows.
 
-By the end of this course the course participants will be able to:
+## Training Modules
 
-- Explain the role of bioinformatics in outbreak response.
-- Navigate Linux command-line environments.
-- Perform pathogen sequence quality control.
-- Conduct genome assembly and phylogenetics analysis.
-- Analyse metagenomic datasets.
-- Build reproducible bioinformatics workflows.
-- Interpret genomic data for public health decision-making.
+### 1. Introduction
+Foundational concepts in bioinformatics, Linux command-line operations and high-performance computing.
 
----
+[Explore Introduction →](modules/introduction.md)
 
-## Target Audiences
+### 2. Metagenomics Analysis
+Explore metagenomic sequencing, read classification and microbial identification.
 
-This course is aimed at Researchers, Laboratory Scientists, Bioinformaticians and Public Health Professionals who are at the frontline of Outbreak response and Genomic surveillance.
+[Explore Metagenomics →](modules/metagenomics.md)
+
+### 3. NGS Analysis
+Learn the fundamental steps involved in processing and analysing next-generation sequencing data.
+
+[Explore NGS Analysis →](modules/ngs-analysis.md)
+
+### 4. Phylogenetics
+Explore sequence alignment, phylogenetic reconstruction and evolutionary analysis.
+
+[Explore Phylogenetics →](modules/phylogenetics.md)
+
+### 5. Pipelines and Workflows
+Learn to develop, execute and manage reproducible bioinformatics workflows.
+
+[Explore Pipelines and Workflows →](modules/pipelines-workflows.md)
+
+## Training Resources
+
+Slides, practical datasets, scripts, software environment specifications and additional references are hosted in our public GitHub repository.
+
+[Access all training materials on GitHub →](https://github.com/GITHUB_ORG/ViGOR_Bioinformatics_training_materials)
 
 ---
 
@@ -34,7 +49,6 @@ While foundational concepts are introduced throughout the course, participants a
 
  * A basic understanding of molecular biology and genetics
  * A basic experience using linux commandline
- * A laptop meeting the recommended software requirements
 
 Participants who are new to linux commandline are encouraged to complete:
 
@@ -46,17 +60,9 @@ Participants who are new to linux commandline are encouraged to complete:
 
 We gratefully acknowledge the contributions of:
 
-- The course instructors and facilitators for developing and delivering the training materials.
+- All the instructors and facilitators for developing and delivering the training materials.
 - The ViGOR project team for coordinating the training programme.
 - Partner institutions and collaborators for their technical expertise and support.
-- The open-source bioinformatics community, whose software, documentation, and educational resources make this training possible.
 
 ---
-
-!!! tip "Need Help?"
-
-    Use the navigation menu on the left to access each day's material and additional resources.
-
----
-
 *ViGOR Bioinformatics Training Resource*
