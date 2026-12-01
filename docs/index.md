@@ -23,7 +23,7 @@ Explore metagenomic sequencing, read classification and microbial identification
 ### 3. NGS Analysis
 Learn the fundamental steps involved in processing and analysing next-generation sequencing data.
 
-[Explore NGS Analysis →](modules/ngs-analysis.md)
+[Explore NGS Analysis →](modules/NGS-analysis.md)
 
 ### 4. Phylogenetics
 Explore sequence alignment, phylogenetic reconstruction and evolutionary analysis.

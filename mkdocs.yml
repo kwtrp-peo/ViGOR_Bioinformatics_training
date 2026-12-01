@@ -112,7 +112,7 @@ nav:
   - Training Modules:
       - Introduction: modules/introduction.md
       - Metagenomics Analysis: modules/metagenomics.md
-      - NGS Analysis: modules/ngs-analysis.md
+      - NGS Analysis: modules/NGS-analysis.md
       - Phylogenetics: modules/phylogenetics.md
       - Pipelines and Workflows: modules/pipelines-workflows.md
 
