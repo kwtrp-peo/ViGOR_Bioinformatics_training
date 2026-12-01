@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://kwtrp-peo.github.io/ViGOR_Bioinformatics/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://kwtrp-peo.github.io/ViGOR_Bioinformatics/modules/NGS-analysis/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://kwtrp-peo.github.io/ViGOR_Bioinformatics/modules/introduction/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://kwtrp-peo.github.io/ViGOR_Bioinformatics/modules/metagenomics/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://kwtrp-peo.github.io/ViGOR_Bioinformatics/modules/phylogenetics/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://kwtrp-peo.github.io/ViGOR_Bioinformatics/modules/pipelines-workflows/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+</urlset>
